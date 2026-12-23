@@ -1,0 +1,2 @@
+# Security Setup
+HTTPS everywhere; secrets only in env/host settings; Better Auth sessions + admin allowlist after verified Google sign-in; server-side validation + price recalculation; Paystack webhook signature + amount verification + idempotency; rate limiting; audit logs; R2 signed uploads (admin only, type/size limits); no card storage; guest booking access via unguessable token; privacy/cookie/retention policies subject to Nigerian legal review.

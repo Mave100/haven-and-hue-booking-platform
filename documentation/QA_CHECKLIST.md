@@ -1,0 +1,4 @@
+# QA Checklist (must pass before live payments)
+Customer: browse, gallery swipe/fullscreen, video, date selection blocks unavailable, price maths (incl. mixed nightly rates), guest checkout, Paystack test success/failure/abandoned, confirmation + PDF download, secure booking lookup, cancellation request.
+Admin: Google login/logout, unauthorized blocked, bookings search/filter/CSV, manual reservation, block dates, price/promo/min-stay edits, media upload/reorder, event enquiry reply/quote, analytics match DB, refund recording.
+Critical: simultaneous checkout race (one winner), duplicate webhook idempotent, expired hold releases dates, amount tampering rejected server-side, invalid dates/guests rejected, notification failure keeps booking, DB persistence + backup restore, mobile 360/390/768/1280 layouts, SEO meta/sitemap/robots, HTTPS + security headers.

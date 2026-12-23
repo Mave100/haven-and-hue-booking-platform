@@ -1,0 +1,4 @@
+{"name":"haven-and-hue-booking-platform","version":"0.2.0","private":true,
+"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node --test tests/booking-core.test.mjs"},
+"dependencies":{"next":"^15.1.0","react":"^19.0.0","react-dom":"^19.0.0","@neondatabase/serverless":"^0.10.4"},
+"devDependencies":{"typescript":"^5.7.0","@types/react":"^19.0.0","@types/node":"^22.0.0"}}

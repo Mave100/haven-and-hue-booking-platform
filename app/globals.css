@@ -1,0 +1,73 @@
+
+:root{--deep:#0c2b33;--navy:#0a1e38;--green:#14342b;--gold:#c6a15b;--gold2:#e3c98f;--cream:#faf6ef;--ink:#232323;--mut:#6b6b66}
+*{box-sizing:border-box}body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;margin:0;font-weight:600}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:rgba(10,30,56,.97);color:var(--cream);border-bottom:1px solid rgba(198,161,91,.5)}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:14px 22px}
+.mono{width:50px;height:50px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--gold2)}
+.brand b{font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.07em}.brand span{display:block;font-size:10px;letter-spacing:.42em;color:var(--gold2);text-transform:uppercase}
+nav a{color:var(--cream);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.sp{flex:1}
+.btn{display:inline-block;border:0;cursor:pointer;border-radius:999px;padding:14px 28px;font-weight:800;text-decoration:none;font-size:15px}
+.btn-gold{background:var(--gold);color:#171106}.btn-deep{background:var(--deep);color:var(--cream)}
+.hero{background:linear-gradient(100deg,rgba(10,30,56,.94) 28%,rgba(20,52,43,.55)),url('/media/living-room.jpg') center/cover;color:var(--cream);padding:84px 0 110px}
+.kicker{letter-spacing:.36em;text-transform:uppercase;font-size:12px;color:var(--gold2);font-weight:700}
+.hero h1{font-size:clamp(52px,7vw,92px);line-height:.98;margin:18px 0}.hero h1 em{color:var(--gold2)}
+.hero p{font-size:18px;line-height:1.7;color:#e9e2d2;max-width:560px}
+.badge{display:inline-block;background:rgba(250,246,239,.13);border:1px solid rgba(250,246,239,.4);padding:8px 15px;border-radius:999px;font-size:13px;font-weight:700;margin:4px 4px 0 0}
+.prices{display:flex;gap:42px;flex-wrap:wrap;margin-top:30px}.prices span{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.prices b{font-family:"Cormorant Garamond",serif;font-size:40px;color:#fff}.strike{text-decoration:line-through;opacity:.6;font-size:26px!important}
+.widget{background:#fff;border-radius:26px;box-shadow:0 26px 64px rgba(10,30,56,.24);border-top:4px solid var(--gold);padding:26px;margin:-64px auto 0;position:relative;z-index:5}
+.grid{display:grid;gap:18px}.wgrid{grid-template-columns:repeat(5,1fr)}
+label{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+input,select,textarea{width:100%;margin-top:8px;padding:13px;border:1.5px solid #ddd3bf;border-radius:14px;font:inherit;background:#fff}
+section{padding:78px 0 8px}.sec{display:flex;align-items:baseline;gap:26px;margin-bottom:38px}
+.sec h2{font-size:clamp(40px,4.6vw,60px);color:var(--deep)}.sec .line{flex:1;height:1px;background:#d8cdb2}
+.cards{grid-template-columns:1fr 1fr}.card{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 16px 44px rgba(10,30,56,.10)}
+.card img.ph{width:100%;height:300px;object-fit:cover;display:block}.pad{padding:30px}
+.card h3{font-size:38px;color:var(--deep)}.card p{color:var(--mut);line-height:1.7}
+.pill{display:inline-block;background:#f3e7cf;color:#6d551f;border-radius:999px;padding:6px 13px;font-weight:800;font-size:13px}
+.rate{font-family:"Cormorant Garamond",serif;font-size:42px;color:var(--deep)}.rate small{font-family:Manrope;font-size:14px;color:var(--mut)}
+.feats{grid-template-columns:repeat(3,1fr)}.feat{background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 30px rgba(10,30,56,.07)}
+.feat .n{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:24px}.feat h3{font-size:29px;color:var(--deep);margin:6px 0}
+.feat p{color:var(--mut);line-height:1.65;margin:0}
+.mosaic{grid-template-columns:1.25fr .75fr}.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block}
+.stack{display:grid;gap:18px}.stack img{height:262px}video{width:100%;height:100%;min-height:420px;object-fit:cover;background:#000;border-radius:22px;display:block}
+.dark{background:linear-gradient(135deg,var(--navy),var(--green));color:var(--cream);border-radius:30px;padding:56px;margin-top:80px}
+.dark h2{font-size:52px}.dark p{color:#e3dcc9;line-height:1.75}.cols{grid-template-columns:1fr 1fr;gap:56px}
+details{border-bottom:1px solid rgba(250,246,239,.25);padding:20px 2px}summary{font-family:"Cormorant Garamond",serif;font-size:27px;color:var(--cream);cursor:pointer}
+details p{color:#e3dcc9;line-height:1.7}
+.quote{background:var(--deep);color:var(--cream);border-radius:20px;padding:24px 28px;margin-top:22px}
+.quote .row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(250,246,239,.18)}
+footer{background:#071426;color:#cfc8b6;margin-top:86px;padding:56px 0 90px}footer h3{color:var(--cream);font-size:34px}footer a{color:var(--gold2)}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#07351a;padding:14px 22px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:30}
+.sticky{display:none}
+@media(max-width:900px){.wgrid,.cards,.feats,.mosaic,.cols{grid-template-columns:1fr}nav a.hide{display:none}
+.hero{padding:56px 0 96px}.dark{padding:36px 28px}video{min-height:300px}
+.sticky{display:block;position:fixed;left:14px;right:150px;bottom:18px;z-index:29;text-align:center}}
+/* Mobile overflow fix 23 Dec 2026 */
+html,body{overflow-x:hidden;max-width:100%}
+img,video{max-width:100%}
+@media(max-width:640px){
+ nav .wrap{gap:12px;padding:12px 16px}
+ nav a[href^="tel:"]{display:none}
+ .brand b{font-size:21px}.mono{width:42px;height:42px;font-size:19px}
+ .hero{padding:48px 0 96px}.hero p{font-size:16px}
+ .prices{gap:22px}.prices b{font-size:32px}
+ .wrap{padding:0 16px}.widget{padding:20px}
+ .sec{gap:16px}.dark{padding:32px 22px}.dark h2{font-size:40px}
+ .pad{padding:24px}.card h3{font-size:32px}
+ footer{padding:44px 0 110px}
+}
+/* Nav mobile fix: Reserve button must never overflow */
+nav .wrap{flex-wrap:nowrap}
+nav .btn{white-space:nowrap}
+@media(max-width:640px){
+ nav .wrap{gap:10px;padding:10px 14px}
+ .mono{width:38px;height:38px;font-size:17px;border-radius:10px;flex:none}
+ .brand b{font-size:18px;letter-spacing:.04em}
+ .brand span{font-size:8px;letter-spacing:.34em}
+ nav .btn{padding:10px 18px;font-size:14px}
+}
+@media(max-width:380px){.brand span{display:none}.brand b{font-size:16px}nav .btn{padding:9px 14px}}
+/* Mobile: lift sticky Book + WhatsApp buttons */
+@media(max-width:900px){.sticky{bottom:50px}.wa{bottom:50px}}

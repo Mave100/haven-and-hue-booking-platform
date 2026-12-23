@@ -1,0 +1,2 @@
+# Deployment Guide
+Host: Netlify Free (commercial allowed; 300 credits/mo) — chukwudi.edosa2@gmail.com. Alternative: Cloudflare Workers/Pages. Do NOT use Vercel Hobby for the live business (non-commercial only). Set all env vars in host dashboard, register Paystack webhook URL, verify Resend domain, attach custom domain when purchased, run QA_CHECKLIST in production with Paystack test mode before switching to live keys.

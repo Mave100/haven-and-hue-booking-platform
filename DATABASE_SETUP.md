@@ -1,0 +1,2 @@
+# Database Setup — Neon PostgreSQL
+PostgreSQL stores apartments, bookings and payment references. Create a Neon project (chukwudi.edosa2@gmail.com), copy the pooled connection string into DATABASE_URL in host env settings only. Run database/schema.sql, then seed the two apartment categories (₦50,000 promo / ₦58,000 original; ₦70,000 promo, no original). Verify: overlapping confirmed booking for same unit is rejected by the exclusion constraint. Backups: Neon restore history + weekly pg_dump export stored privately.
