@@ -71,3 +71,5 @@ nav .btn{white-space:nowrap}
 @media(max-width:380px){.brand span{display:none}.brand b{font-size:16px}nav .btn{padding:9px 14px}}
 /* Mobile: lift sticky Book + WhatsApp buttons */
 @media(max-width:900px){.sticky{bottom:50px}.wa{bottom:50px}}
+/* Desktop: lift WhatsApp pill clear of Powered by Netlify badge (mobile 50px unchanged) */
+@media(min-width:901px){.wa{bottom:76px}}
